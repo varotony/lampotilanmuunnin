@@ -1,0 +1,19 @@
+.navbar {
+    background-color:black;
+    border-bottom: 5px solid;
+    padding: 1rem;
+} 
+
+.container {
+  margin: 3rem auto;
+  width: 500px;
+  overflow: auto;
+  padding: 3rem 2rem;
+  background-color: ghostwhite ;
+  border-radius: 2%;
+  border: 2px solid;
+}
+
+.error {
+    color: orangered
+}
