@@ -38,8 +38,10 @@ function näytäCelsius() {
         return;
     }
 
-    let fahrenheit = muunnaFahrenheittoCelsius(celsius);
-    document.getElementById("tulos").innerHTML = `${celsius}°C on ${fahrenheit}°F`;
+    let fahrenheit = muunnaCelsiustoFahrenheit(celsius);
+    // Pyörristetään tulos yhden desimaalin tarkkuudella
+    let f = fahrenheit.toFixed(1);
+    document.getElementById("tulos").innerHTML = `${celsius}°C on ${f}°F`;
 }
 
 function näytäFahrenheit() {
@@ -70,8 +72,9 @@ function näytäFahrenheit() {
         return;
     }
 
-    let celsius = muunnaCelsiustoFahrenheit(fahrenheit);
-    document.getElementById("tulos2").innerHTML = `${fahrenheit}°F on ${celsius}°C`;
+    let celsius = muunnaFahrenheittoCelsius(fahrenheit);
+    let c = celsius.toFixed(1);
+    document.getElementById("tulos2").innerHTML = `${fahrenheit}°F on ${c}°C`;
 }
 
 // Tyhjentää tuloksen kun kenttä on valittu
